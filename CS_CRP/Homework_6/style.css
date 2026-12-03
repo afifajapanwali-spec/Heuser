@@ -1,0 +1,28 @@
+/* style.css – Galaxy Catcher (Stage 3 – Sensory Feedback) */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #05010f;          /* deep space colour behind canvas */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+}
+
+canvas {
+    display: block;
+    /* maintain 2:3 ratio */
+    aspect-ratio: 2 / 3;
+    max-width: 100vw;
+    max-height: 100vh;
+    cursor: pointer;
+    box-shadow:
+        0 0  60px rgba(130,  0, 255, 0.45),
+        0 0 120px rgba(  0, 80, 255, 0.18);
+}
